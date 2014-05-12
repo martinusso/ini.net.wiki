@@ -17,7 +17,7 @@ Employees=12,345
 
 Below is a C# example piece of code that describes how to read the values from the INI file from the file above:
 
-```
+```cs
 using Ini.Net;
 
 IniFile iniFile = new IniFile("config_file.ini");
@@ -29,7 +29,7 @@ int companyEmployees = iniFile.ReadInteger("Company", "Employees");
 
 And now we will to write some values in the INI file:
 
-```
+```cs
 string companyWebsite = "www.ini.net";
 iniFile.WriteString("Company", "Website", companyWebsite);
 
