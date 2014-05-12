@@ -20,7 +20,7 @@ Below is a C# example piece of code that describes how to read the values from t
 ```cs
 using Ini.Net;
 
-IniFile iniFile = new IniFile("config_file.ini");
+IniFile iniFile = new IniFile("config_filename.ini");
 
 string companyName = iniFile.ReadString("Company", "Name");
 string companyType = iniFile.ReadString("Company", "Type");
