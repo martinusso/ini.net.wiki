@@ -5,4 +5,5 @@ Ini.Net is a simple .NET library for managing INI files.
 
 * IniFile
     * [[Getting Started|Getting-started-with-IniFile]]
+    * [[Features available|Features-available]]
 
