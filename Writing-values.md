@@ -23,5 +23,5 @@ bool isBrazilian = true;
 iniFile.WriteBoolean("Account", "Brazilian", isBrazilian);
 
 bool age = 30;
-iniFile.WriteInteger("account", "Age", age);
+iniFile.WriteInteger("Account", "Age", age);
 ```
