@@ -1,4 +1,4 @@
-The utility allows writing in INI file various types of data:
+The Ini.Net allows writing in INI file various types of data:
 
 * Write String: `public bool WriteString(string section, string key, string value)`
 * Write Boolean: `public bool WriteBoolean(string section, string key, bool value)`
